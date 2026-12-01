@@ -7,6 +7,8 @@ This registry is the result of this initial effort. It is not a final output but
 
 The registry is designed to include UK institutional, regional, national, European and international resources available to UK researchers. It also includes public and private compute, tools, and AI services.
 
+The registry is not a recommendation or endorsement of any particular service, but rather a community-owned registry of UK digital research infrastructure. 
+
 **Who compiled it.** The registry was initially compiled by the project lead (Karina Rodriguez Echavarria, University of Brighton) in November 2026. The scope, structure, and wording were decided after reviewing other infrastructure registries, and she is responsible for the content of this first version. Later contributors are credited in each entry's "Collected by" field and in the repository history.
 
 **Use of AI.** As a project about AI capability, we used AI ourselves, and want to be open about how. The first version was drafted with the help of Claude (Anthropic; model Claude Opus 5.5). Claude searched public web pages, suggested the field structure (based on the EOSC Service Profile v5.0), drafted entries for Karina to review, and wrote the scripts that build the API.
